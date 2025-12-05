@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="utf-8" />
+        <title>Chronomètre</title>
+        <link rel="stylesheet" type="text/css" href="style.css">
+        <link rel="icon" href="chronometre.png">
+    </head>
+    <body>
+        <div class="chronomètre">
+            <div class="time">
+                <span>0 h</span>
+                <span>0 mn</span>
+                <span>0.</span>
+                <span class="adjustment">0</span>
+                <span>s</span>
+            </div>
+            <div class="controls">
+                <button id="start" onclick="start()">Start</button>
+                <button id="stop" onclick="stop()">Stop</button>
+                <button id="reset" onclick="reset()">Reset</button>
+            </div>
+            <p class="signature">AKINRO Olagnindé Harry | Bénin | <span id="sign">Abomey-Calavi</span></p>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>
